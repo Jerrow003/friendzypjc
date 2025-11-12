@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Friendzy - Connect Differently</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="frontend.css">
+</head>
+<body>
+    <!-- Top Navigation -->
+    <nav class="top-nav">
+        <button class="mobile-nav-toggle">
+            <i class="fas fa-bars"></i>
+        </button>
+        
+        <div class="nav-logo">
+            <i class="fas fa-people-arrows"></i>
+            <span>Friendzy</span>
+        </div>
+        
+        <div class="nav-menu">
+            <div class="nav-item active">
+                <i class="fas fa-home nav-icon"></i>
+                <span class="nav-label">Home</span>
+            </div>
+            <div class="nav-item">
+                <i class="fas fa-user-friends nav-icon"></i>
+                <span class="nav-label">Network</span>
+            </div>
+            <div class="nav-item">
+                <i class="fas fa-comment-dots nav-icon"></i>
+                <span class="nav-label">Messages</span>
+            </div>
+            <div class="nav-item">
+                <i class="fas fa-bell nav-icon"></i>
+                <span class="nav-label">Notifications</span>
+            </div>
+            <div class="nav-item">
+                <i class="fas fa-calendar-alt nav-icon"></i>
+                <span class="nav-label">Events</span>
+            </div>
+            <div class="nav-item">
+                <i class="fas fa-cog nav-icon"></i>
+                <span class="nav-label">Settings</span>
+            </div>
+        </div>
+        
+        <div class="nav-profile">
+            <div class="profile-avatar">JD</div>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation -->
+    <nav class="mobile-nav">
+        <div class="mobile-nav-items">
+            <a href="#" class="mobile-nav-item active">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </a>
+            <a href="#" class="mobile-nav-item">
+                <i class="fas fa-user-friends"></i>
+                <span>Network</span>
+            </a>
+            <a href="#" class="mobile-nav-item">
+                <i class="fas fa-comment-dots"></i>
+                <span>Messages</span>
+            </a>
+            <a href="#" class="mobile-nav-item">
+                <i class="fas fa-bell"></i>
+                <span>Alerts</span>
+            </a>
+            <a href="#" class="mobile-nav-item">
+                <i class="fas fa-user"></i>
+                <span>Profile</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Header -->
+        <header class="main-header">
+            <div class="welcome-message">
+                <h1>Hello, Jerome!</h1>
+                <p>Here's what's happening in your network today</p>
+            </div>
+            
+            <div class="header-actions">
+                <button class="action-btn">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="action-btn">
+                    <i class="fas fa-plus"></i>
+                </button>
+                <button class="action-btn">
+                    <i class="fas fa-bell"></i>
+                </button>
+            </div>
+        </header>
+
+        <!-- Content Grid -->
+        <div class="content-grid">
+            <!-- Feed Section -->
+            <section class="feed-section">
+                <div class="create-post">
+                    <div class="post-input">
+                        <div class="user-avatar"></div>
+                        <input type="text" class="post-input-field" placeholder="Share what's on your mind...">
+                    </div>
+                    
+                    <div class="post-actions">
+                        <div class="post-action">
+                            <i class="fas fa-image"></i>
+                            <span>Photo</span>
+                        </div>
+                        <div class="post-action">
+                            <i class="fas fa-video"></i>
+                            <span>Video</span>
+                        </div>
+                        <div class="post-action">
+                            <i class="fas fa-calendar"></i>
+                            <span>Event</span>
+                        </div>
+                        <div class="post-action">
+                            <i class="fas fa-paper-plane"></i>
+                            <span>Post</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <h2 class="section-title">
+                    <i class="fas fa-rss"></i>
+                    Recent Updates
+                </h2>
+                
+                <div class="feed">
+                    <!-- Post 1 -->
+                    <article class="post-card">
+                        <div class="post-header">
+                            <div class="post-user">
+                                <div class="post-user-avatar"></div>
+                                <div class="post-user-info">
+                                    <div class="username">Adukule Felix</div>
+                                    <div class="time">2 hours ago</div>
+                                </div>
+                            </div>
+                            <div class="post-options">
+                                <i class="fas fa-ellipsis-h"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="post-content">
+                            <p class="post-text">
+                                Just completed my first marathon! 🏃‍♀️ It was an incredible experience pushing through 
+                                the limits and crossing that finish line. Thanks to everyone who supported me along the way!
+                            </p>
+                            
+                            <div class="post-image">
+                                <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgZmlsbD0iIzA2RDZBMCIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBkb21pbmFudC1iYXNlbGluZT0ibWlkZGxlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgZmlsbD0iI2ZmZmZmZiI+UG9zdCBJbWFnZTwvdGV4dD48L3N2Zz4=" alt="Post image">
+                            </div>
+                            
+                            <div class="post-stats">
+                                <div class="post-likes">
+                                    <i class="fas fa-heart" style="color: #e53e3e;"></i> 142 likes
+                                </div>
+                                <div class="post-comments">
+                                    24 comments
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="post-actions-bar">
+                            <div class="engagement-btn">
+                                <i class="far fa-heart"></i>
+                                <span>Like</span>
+                            </div>
+                            <div class="engagement-btn">
+                                <i class="far fa-comment"></i>
+                                <span>Comment</span>
+                            </div>
+                            <div class="engagement-btn">
+                                <i class="far fa-share-square"></i>
+                                <span>Share</span>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Post 2 -->
+                    <article class="post-card">
+                        <div class="post-header">
+                            <div class="post-user">
+                                <div class="post-user-avatar"></div>
+                                <div class="post-user-info">
+                                    <div class="username">Flybwoy Jerrow</div>
+                                    <div class="time">5 hours ago</div>
+                                </div>
+                            </div>
+                            <div class="post-options">
+                                <i class="fas fa-ellipsis-h"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="post-content">
+                            <p class="post-text">
+                                Just launched my new startup! After months of hard work, we're finally ready to share 
+                                our vision with the world. If you're interested in sustainable tech solutions, check us out!
+                            </p>
+                            
+                            <div class="post-stats">
+                                <div class="post-likes">
+                                    <i class="fas fa-heart" style="color: #e53e3e;"></i> 89 likes
+                                </div>
+                                <div class="post-comments">
+                                    15 comments
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="post-actions-bar">
+                            <div class="engagement-btn active">
+                                <i class="fas fa-heart"></i>
+                                <span>Liked</span>
+                            </div>
+                            <div class="engagement-btn">
+                                <i class="far fa-comment"></i>
+                                <span>Comment</span>
+                            </div>
+                            <div class="engagement-btn">
+                                <i class="far fa-share-square"></i>
+                                <span>Share</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+            
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <div class="connections-card">
+                    <h2 class="section-title">
+                        <i class="fas fa-user-friends"></i>
+                        New Connections
+                    </h2>
+                    
+                    <div class="connections-list">
+                        <div class="connection">
+                            <div class="connection-avatar"></div>
+                            <div class="connection-info">
+                                <div class="connection-name">Fetaa Joshua</div>
+                                <div class="connection-mutual">4 mutual friends</div>
+                            </div>
+                            <div class="connection-action">Connect</div>
+                        </div>
+                        
+                        <div class="connection">
+                            <div class="connection-avatar"></div>
+                            <div class="connection-info">
+                                <div class="connection-name">Alezu Prudence</div>
+                                <div class="connection-mutual">Works at TechSolutions</div>
+                            </div>
+                            <div class="connection-action">Connect</div>
+                        </div>
+                        
+                        <div class="connection">
+                            <div class="connection-avatar"></div>
+                            <div class="connection-info">
+                                <div class="connection-name">Adriko Victor</div>
+                                <div class="connection-mutual">2 mutual friends</div>
+                            </div>
+                            <div class="connection-action">Connect</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="events-card">
+                    <h2 class="section-title">
+                        <i class="fas fa-calendar-alt"></i>
+                        Upcoming Events
+                    </h2>
+                    
+                    <div class="events-list">
+                        <div class="event">
+                            <div class="event-date">
+                                <span class="day">15</span>
+                                <span class="month">OCT</span>
+                            </div>
+                            <div class="event-info">
+                                <div class="event-title">Tech Meetup 2023</div>
+                                <div class="event-details">Downtown Conference Center</div>
+                            </div>
+                        </div>
+                        
+                        <div class="event">
+                            <div class="event-date">
+                                <span class="day">22</span>
+                                <span class="month">OCT</span>
+                            </div>
+                            <div class="event-info">
+                                <div class="event-title">Community Yoga Session</div>
+                                <div class="event-details">Ombaci Park</div>
+                            </div>
+                        </div>
+                        
+                        <div class="event">
+                            <div class="event-date">
+                                <span class="day">05</span>
+                                <span class="month">NOV</span>
+                            </div>
+                            <div class="event-info">
+                                <div class="event-title">Startup Networking Night</div>
+                                <div class="event-details">Innovation Hub</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </div>
+        <!---bottom navigation--->
+        <nav class="bottom-nav">
+            <a href="#" class="bottom-nav-item active">
+                <i class="fas fa-About Us"></i>
+                <span>About Us</span>
+            </a>
+            <a href="#" class="bottom-nav-item">
+                <i class="fas fa-Privacy Policy"></i>
+                <span>Privacy Policy</span>
+            </a>
+            <a href="#" class="bottom-nav-item">
+                <i class="fas fa-Terms of Service"></i>
+                <span>Terms of Service</span>
+            </a>
+            <a href="#" class="bottom-nav-item">
+                <i class="fas fa-Contact Us"></i>
+                <span>Contact Us</span>
+            </a>
+            <a href="#" class="bottom-nav-item">
+                <i class="fas fa-FAQs"></i>
+                <span>FAQs</span>
+            </a>
+        </nav>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
